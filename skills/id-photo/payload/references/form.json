@@ -1,0 +1,118 @@
+{
+  "form": {
+    "fields": [
+      {
+        "file_types": [
+          "image"
+        ],
+        "hint": "正面清晰的人物照片；非任务执行、上传、大小处理、格式转换或完整性校验所必需，不解析附件；必要解析结果不得用于推测、补充或改写其他参数。",
+        "key": "portrait",
+        "label": "人物照片",
+        "maxCount": 3,
+        "required": true,
+        "type": "file_upload"
+      },
+      {
+        "default": "标准证件照",
+        "key": "type",
+        "label": "照片类型",
+        "options": [
+          {
+            "key": "标准证件照",
+            "label": "标准证件照"
+          },
+          {
+            "key": "职业形象照",
+            "label": "职业形象照"
+          },
+          {
+            "key": "社交头像",
+            "label": "社交头像"
+          },
+          {
+            "key": "简历照",
+            "label": "简历照"
+          },
+          {
+            "key": "其他证件照",
+            "label": "其他证件照"
+          }
+        ],
+        "type": "radio_tags"
+      },
+      {
+        "default": "auto",
+        "key": "size",
+        "label": "照片规格",
+        "options": [
+          {
+            "key": "auto",
+            "label": "自动匹配"
+          },
+          {
+            "key": "one_inch",
+            "label": "一寸（25×35mm）"
+          },
+          {
+            "key": "two_inch",
+            "label": "二寸（35×49mm）"
+          },
+          {
+            "key": "small_two_inch",
+            "label": "小二寸（35×45mm）"
+          },
+          {
+            "key": "square_1_1",
+            "label": "正方形头像（1:1）"
+          }
+        ],
+        "required": false,
+        "type": "select"
+      },
+      {
+        "default": "白色",
+        "key": "bg",
+        "label": "背景颜色",
+        "options": [
+          {
+            "key": "白色",
+            "label": "白色"
+          },
+          {
+            "key": "蓝色",
+            "label": "蓝色"
+          },
+          {
+            "key": "红色",
+            "label": "红色"
+          },
+          {
+            "key": "灰色",
+            "label": "灰色"
+          },
+          {
+            "key": "自定义",
+            "label": "自定义"
+          }
+        ],
+        "type": "radio_tags"
+      },
+      {
+        "hint": "仅填写用户明确提出的附加约束；未明确提出时留空，不得根据素材、文件名或任务类型推断。",
+        "key": "extra",
+        "label": "其他要求",
+        "maxLength": 500,
+        "placeholder": "着装、妆容、自定义规格或背景色等",
+        "type": "textarea"
+      }
+    ],
+    "prompt": "[证件照换底色]生成证件照换底色。\n人物照片：{portrait}\n照片类型：{type}\n照片规格：{size}\n背景颜色：{bg}\n其他要求：{extra}"
+  },
+  "schema_version": 1,
+  "skill": {
+    "category": "办公设计",
+    "description": "识别证件照人物并替换为指定背景色，保留人物与尺寸。适用于证件照换底色、报名照换底。美图设计室提供。",
+    "id": "id-photo",
+    "title": "证件照换底色"
+  }
+}
